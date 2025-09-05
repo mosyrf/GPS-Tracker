@@ -1,0 +1,15 @@
+
+1. Tujuan:
+	- Membuat sistem pelacakan dengan teknologi GPS (lacak lokasi) dan GSM (kirim lokasi) yang dilengkapi dengan sensor parameter lingkungan.
+2. Data disajikan dalam bentuk:
+	- Tampilan dinamis dengan delay tiap slide data => Interupsi push button mengirim lokasi.
+	- Dashboard dinamis menggunakan slide switch => Interupsi push button akan mengirim lokasi.
+	- Menu dinamis menggunakan push button atau rotary encoder => Terdapat pilihan tersendiri.
+3. Metode pembuatan:
+	- Simulasi Wokwi (Opsi ditinggalkan, karena sudah memiliki bahan)
+	- Menggunakan jumper dan projectboard => Paling masuk akal sampai prototipe awal terbentuk.
+	- Menyolder pada PCB Matrix => Dapat dilakukan setelah prototipe awal selesai.
+	- Manufaktur PCB => Sedikit berat untuk sampai kesini.
+4. Simpulan:
+	- Menyelesaikan prototipe awal (Tampilan dinamis dengan delay dan Interupsi switch)
+	- 

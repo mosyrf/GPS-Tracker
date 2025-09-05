@@ -1,0 +1,12 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Buck-Boost_Converter")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/Buck-Boost_Converter.kicad_sym")(options "")(descr ""))
+  (lib (name "Charger_Module")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/Charger_Module.kicad_sym")(options "")(descr ""))
+  (lib (name "GPS_Module")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/GPS_Module.kicad_sym")(options "")(descr ""))
+  (lib (name "GSM_Module")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/GSM_Module.kicad_sym")(options "")(descr ""))
+  (lib (name "Logic Level Converter")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/Logic Level Converter.kicad_sym")(options "")(descr ""))
+  (lib (name "RTC_Module")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/RTC_Module.kicad_sym")(options "")(descr ""))
+  (lib (name "Sensor_Module")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/Sensor_Module.kicad_sym")(options "")(descr ""))
+  (lib (name "OLED_Module")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/OLED_Module.kicad_sym")(options "")(descr ""))
+  (lib (name "ESP32_DevBoard")(type "KiCad")(uri "C:/Users/muham/OneDrive/Dokumen/KiCad/8.0/symbols/ESP32_DevBoard.kicad_sym")(options "")(descr ""))
+)
